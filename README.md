@@ -14,6 +14,7 @@
   <img alt="MCP stdio" src="https://img.shields.io/badge/MCP-stdio-6a3fd6?style=flat-square">
   <img alt="Plugin platform: macOS" src="https://img.shields.io/badge/plugin-macOS-lightgrey?style=flat-square&logo=apple">
   <img alt="CLI: macOS, Windows, Linux" src="https://img.shields.io/badge/CLI-macOS%20%7C%20Windows%20%7C%20Linux-2dd4bf?style=flat-square">
+  <a href="https://m8ven.ai/mcp/mahendartea-craft-tools-jmf4dq?s=readme"><img alt="M8ven: continuously verified" src="https://m8ven.ai/badge/mcp/mahendartea-craft-tools-jmf4dq"></a>
 </p>
 
 **Craft Tools** is a community [Antigravity](https://antigravity.google/docs/plugins) plugin that bundles local **Model Context Protocol (MCP)** servers for five [ArtCraft](https://getartcraft.com/) creative apps. It lets an AI agent inspect, edit, animate, render, and export real projects using the same commands as the app UI. The bundled skill also documents the apps' command-line tools for macOS, Windows, and Linux.
